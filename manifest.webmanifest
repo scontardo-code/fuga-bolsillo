@@ -1,0 +1,30 @@
+{
+  "name": "Fuga Bolsillo",
+  "short_name": "Fuga",
+  "description": "Tu Fuga en el bolsillo: solo para mirar, abre sin señal.",
+  "start_url": "/fuga-bolsillo/hoy",
+  "scope": "/fuga-bolsillo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E1226",
+  "theme_color": "#0E1226",
+  "lang": "es-CL",
+  "icons": [
+    {
+      "src": "/fuga-bolsillo/icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/fuga-bolsillo/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/fuga-bolsillo/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

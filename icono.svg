@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!--
+    «Cumbre» (20-11-2026): una montaña dorada con nieve en la cumbre, la ruta
+    que sube en zigzag y la segunda cima en naranja. Más sobrio y deportivo
+    que el anterior (ruedas y corredor).
+    Si cambias la geometría, actualiza scripts/generar-iconos.ts y vuelve a
+    correrlo para regenerar los PNG y el .ico.
+  -->
+  <rect width="64" height="64" rx="14" fill="#0E1226"/>
+  <path d="M6 50 L25 18 L34 32 L41 23 L58 50 Z" fill="#FFC53D"/>
+  <path d="M25 18 L30.5 26.5 L27.5 25 L24.5 28 L21.2 24.5 Z" fill="#FFFFFF"/>
+  <path d="M41 23 L45.5 30 L42.5 29 L40 31 L37.3 28.6 Z" fill="#FF8A1F"/>
+  <path d="M17 50 L31 44 L24 39 L34 34" stroke="#0E1226" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
